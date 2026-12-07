@@ -9,6 +9,8 @@ A complete, 100% original PHP script to run **your own digital-products store** 
 
 🌍 **Arabic version:** https://github.com/esmhack/X-ESM-Store-ar
 
+> 📌 **Current version: 1.1.0** — existing owners update for free from the admin panel (Updates & Add-ons page, automatic backup before applying).
+
 ---
 
 ## 🎯 Live Demo
@@ -21,6 +23,24 @@ A complete, 100% original PHP script to run **your own digital-products store** 
 | Admin | `admin@demo.com`| `admin1234`|
 
 ---
+
+## 🆕 What's New in v1.1.0
+
+A full interface refresh for both the storefront and the admin panel:
+
+**Storefront**
+- New **"About the store" mega menu** — quick links with icons and short descriptions
+- **Floating side dock** for one-click navigation, with your profile avatar first when you are logged in
+- **Dark / light theme toggle** — a soft light theme that is easy on the eyes
+- **Profile page reorganized into tabs** — avatar, account details, email and password, plus your **Orders and Purchases** right inside your profile
+- On mobile, the side dock becomes a slide-in menu with a floating button
+
+**Admin panel**
+- Wider **1460px** workspace and a grouped sidebar (Home / Sales / Catalog / System)
+- Dashboard with icons on the stat cards, a quick-actions side column and recent orders with status badges
+- Orders page with clickable **status filter cards** (All / Pending / Approved / Rejected) with live counts and colored status badges
+- Settings and Licenses reorganized into **side tabs**; payment methods and legal pages are picked from a simple selector
+- Safer user management — admin accounts show no role/status action buttons
 
 ## ✨ Features
 
